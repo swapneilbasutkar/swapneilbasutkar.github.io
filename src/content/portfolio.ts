@@ -228,9 +228,10 @@ await classifier.classify("Impossible Foods");
       title: "Software Engineer I",
       period: "May 2026 — Present",
       bullets: [
+        "Built the entire Scheduler feature in the product, end to end, letting customers run their workflows on a schedule. Used RabbitMQ for the schedule queues and Angular for the frontend.",
+        "Designed and built a checkpoint system for data retrieval, with the entire backend in Python: progress is persisted as a run proceeds, so after a failure the process restarts from the point of failure instead of from the beginning. This saves customers significant time and effort and avoids redundant processing, reducing runtime and infrastructure cost.",
         "Built and deployed an internal AI agent with a custom Claude Agent Skill for Workday implementation analysis and configuration, reducing manual subject-matter expert effort by 80%. Owned requirements gathering, success criteria, agent design, and production rollout.",
         "Delivered Python and Node.js product features and production fixes, translating client-reported issues into engineering changes and deploying through GitHub Actions CI/CD.",
-        "Redesigned Robot Framework pipelines with persisted checkpoints and idempotent recovery so interrupted enterprise workflows resume without redundant processing, reducing runtime and infrastructure cost.",
       ],
     },
     {
