@@ -331,6 +331,12 @@ await classifier.classify("Impossible Foods");
 
   certifications: [
     {
+      name: "Claude Certified Architect – Foundations",
+      issuer: "Anthropic",
+      image: "/certs/claude-certified-architect-foundations.png",
+      url: "https://www.credly.com/badges/a0e7399c-a053-4264-b131-217481c863bd/linked_in?t=tp1i1j",
+    },
+    {
       name: "Advanced Prompt Engineer with Coding",
       issuer: "Deloitte AI Academy (DataCamp)",
       date: "Apr 2025",

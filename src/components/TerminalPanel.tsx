@@ -49,6 +49,10 @@ function navigateTo(target: string) {
   const element = document.getElementById(target);
   if (!element) return;
 
+  // A project may sit inside the collapsed projects dropdown.
+  const details = element.closest("details");
+  if (details) details.open = true;
+
   element.scrollIntoView({
     behavior: prefersReducedMotion() ? "auto" : "smooth",
     block: "start",

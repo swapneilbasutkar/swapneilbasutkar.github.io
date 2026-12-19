@@ -1,5 +1,6 @@
 import { Fragment } from "react";
 import { portfolio } from "@/content/portfolio";
+import { withBasePath } from "@/lib/basePath";
 import { Panel } from "./Panel";
 import { Section } from "./Section";
 
@@ -95,10 +96,32 @@ export function StackJson() {
           <h3 className="mb-3 text-sm text-amber">Certification</h3>
           <ul className="space-y-3">
             {certifications.map((item) => (
-              <li key={item.name}>
-                <p className="text-[0.95rem] text-fg">{item.name}</p>
-                <p className="text-sm text-muted">{item.issuer}</p>
-                <p className="text-sm text-dim">{item.date}</p>
+              <li key={item.name} className="flex items-start gap-4">
+                {item.image && (
+                  // eslint-disable-next-line @next/next/no-img-element
+                  <img
+                    src={withBasePath(item.image)}
+                    alt={`${item.name} badge`}
+                    width={72}
+                    height={72}
+                    className="h-[72px] w-[72px] shrink-0 object-contain"
+                  />
+                )}
+                <div>
+                  <p className="text-[0.95rem] text-fg">{item.name}</p>
+                  <p className="text-sm text-muted">{item.issuer}</p>
+                  {item.date && <p className="text-sm text-dim">{item.date}</p>}
+                  {item.url && (
+                    <a
+                      href={item.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-sm text-amber underline-offset-4 hover:underline"
+                    >
+                      View credential ↗
+                    </a>
+                  )}
+                </div>
               </li>
             ))}
           </ul>

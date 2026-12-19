@@ -95,7 +95,11 @@ export interface Education {
 export interface Certification {
   name: string;
   issuer: string;
-  date: string;
+  date?: string;
+  /** Link to the credential, e.g. a Credly badge. */
+  url?: string;
+  /** Badge image path under /public. */
+  image?: string;
 }
 
 export interface ResumeAsset {
